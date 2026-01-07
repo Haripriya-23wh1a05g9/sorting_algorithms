@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sorting Algorithms – Step Visualization</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Sorting Algorithms – Step by Step Visualization</h1>
+
+        <input
+            type="text"
+            id="arrayInput"
+            placeholder="Enter array e.g. 5,3,8,1"
+        >
+
+        <div class="buttons">
+            <button onclick="bubbleSort()">Bubble Sort</button>
+            <button onclick="selectionSort()">Selection Sort</button>
+            <button onclick="insertionSort()">Insertion Sort</button>
+            <button onclick="quickSortWrapper()">Quick Sort</button>
+            <button onclick="mergeSortWrapper()">Merge Sort</button>
+            <button onclick="heapSortWrapper()">Heap Sort</button>
+        </div>
+
+        <div id="output"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
